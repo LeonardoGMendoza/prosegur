@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProsegurMonitor.Application/ProsegurMonitor.Application.csproj" />
+  <Project Path="ProsegurMonitor.Domain/ProsegurMonitor.Domain.csproj" />
+  <Project Path="ProsegurMonitor.Infrastructure/ProsegurMonitor.Infrastructure.csproj" />
+</Solution>

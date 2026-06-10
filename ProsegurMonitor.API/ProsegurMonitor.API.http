@@ -1,0 +1,6 @@
+@ProsegurMonitor.API_HostAddress = http://localhost:5070
+
+GET {{ProsegurMonitor.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

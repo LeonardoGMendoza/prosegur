@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProsegurMonitor.API", "ProsegurMonitor.API\ProsegurMonitor.API.csproj", "{772F4964-BB13-4AEE-AC47-22A5D82FA50E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProsegurMonitor.Domain", "ProsegurMonitor.Domain\ProsegurMonitor.Domain.csproj", "{06BF26AB-6A6F-44A9-B521-814E5C0EB69A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProsegurMonitor.Application", "ProsegurMonitor.Application\ProsegurMonitor.Application.csproj", "{A106F38C-0888-415D-A110-CDE70FB739CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProsegurMonitor.Infrastructure", "ProsegurMonitor.Infrastructure\ProsegurMonitor.Infrastructure.csproj", "{79C625C3-97B8-46FB-8F7B-EE8AD924659D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProsegurMonitor.Worker", "ProsegurMonitor.Worker\ProsegurMonitor.Worker.csproj", "{A6539704-9EF5-4438-A491-9DD07D55CB7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{772F4964-BB13-4AEE-AC47-22A5D82FA50E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{772F4964-BB13-4AEE-AC47-22A5D82FA50E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{772F4964-BB13-4AEE-AC47-22A5D82FA50E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{772F4964-BB13-4AEE-AC47-22A5D82FA50E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06BF26AB-6A6F-44A9-B521-814E5C0EB69A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06BF26AB-6A6F-44A9-B521-814E5C0EB69A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06BF26AB-6A6F-44A9-B521-814E5C0EB69A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06BF26AB-6A6F-44A9-B521-814E5C0EB69A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A106F38C-0888-415D-A110-CDE70FB739CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A106F38C-0888-415D-A110-CDE70FB739CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A106F38C-0888-415D-A110-CDE70FB739CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A106F38C-0888-415D-A110-CDE70FB739CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79C625C3-97B8-46FB-8F7B-EE8AD924659D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79C625C3-97B8-46FB-8F7B-EE8AD924659D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79C625C3-97B8-46FB-8F7B-EE8AD924659D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79C625C3-97B8-46FB-8F7B-EE8AD924659D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6539704-9EF5-4438-A491-9DD07D55CB7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6539704-9EF5-4438-A491-9DD07D55CB7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6539704-9EF5-4438-A491-9DD07D55CB7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6539704-9EF5-4438-A491-9DD07D55CB7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
